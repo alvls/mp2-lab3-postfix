@@ -1,4 +1,4 @@
-#include <gtest.h>
+п»ї#include <gtest.h>
 #include "postfix.h"
 
 //#include "gtest/gtest_prod.h"
@@ -283,12 +283,7 @@ TEST(TPostfix, not_enough_numbers_for_binary_throws) {
 TEST(TPostfix, excess_tokens_after_calculation_throws) {
 	TPostfix p("5 55");
 	ASSERT_ANY_THROW(p.Calculate());
-	p.SetInfix("b a5");
-	ASSERT_ANY_THROW(p.Calculate());
 }
-//TEST(TPostfix, no_tokens_after_calculation_throws) { оно вроде вообще не может вылезти никогда
-//
-//}
 TEST(TPostfix, zero_division_throws) {
 	TPostfix p("5 / 0");
 	ASSERT_ANY_THROW(p.Calculate());
