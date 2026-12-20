@@ -137,7 +137,7 @@ double TPostfix::Calculate() // (a + b) * c => a b + c *  || a + b * (-c) => a b
     if (postfix.empty()) { return 0; }
 
     for (const std::string& token : postfix) {
-        if (IsVar(token) && token != "NEGATE") {  // операнды
+        if (IsVar(token)) {  // операнды
             if (vars.find(token) == vars.end()) {
                 vars[token] = GetVar(token);
             }

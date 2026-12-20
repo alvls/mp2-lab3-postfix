@@ -3,32 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F266A6B4-CBC2-41C0-9F55-056959ABA352}|base_test\\base_test.vcxproj|C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base_test\\test_tpostfix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{F266A6B4-CBC2-41C0-9F55-056959ABA352}|base_test\\base_test.vcxproj|solutionrelative:base_test\\test_tpostfix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{4854D7B0-72B7-4276-BE33-BFADBC979165}|base\\base.vcxproj|C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base\\sample_postfix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{4854D7B0-72B7-4276-BE33-BFADBC979165}|base\\base.vcxproj|solutionrelative:base\\sample_postfix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F266A6B4-CBC2-41C0-9F55-056959ABA352}|base_test\\base_test.vcxproj|C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base_test\\test_tstack.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{F266A6B4-CBC2-41C0-9F55-056959ABA352}|base_test\\base_test.vcxproj|solutionrelative:base_test\\test_tstack.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F266A6B4-CBC2-41C0-9F55-056959ABA352}|base_test\\base_test.vcxproj|C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base\\postfix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{F266A6B4-CBC2-41C0-9F55-056959ABA352}|base_test\\base_test.vcxproj|solutionrelative:base\\postfix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{4854D7B0-72B7-4276-BE33-BFADBC979165}|base\\base.vcxproj|C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base\\stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4854D7B0-72B7-4276-BE33-BFADBC979165}|base\\base.vcxproj|solutionrelative:base\\stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4854D7B0-72B7-4276-BE33-BFADBC979165}|base\\base.vcxproj|C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base\\postfix.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{4854D7B0-72B7-4276-BE33-BFADBC979165}|base\\base.vcxproj|solutionrelative:base\\postfix.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F266A6B4-CBC2-41C0-9F55-056959ABA352}|base_test\\base_test.vcxproj|C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base_test\\test_main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{F266A6B4-CBC2-41C0-9F55-056959ABA352}|base_test\\base_test.vcxproj|solutionrelative:base_test\\test_main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{F266A6B4-CBC2-41C0-9F55-056959ABA352}|base_test\\base_test.vcxproj|C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base_test\\test_tpostfix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F266A6B4-CBC2-41C0-9F55-056959ABA352}|base_test\\base_test.vcxproj|solutionrelative:base_test\\test_tpostfix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4854D7B0-72B7-4276-BE33-BFADBC979165}|base\\base.vcxproj|C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base\\stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{4854D7B0-72B7-4276-BE33-BFADBC979165}|base\\base.vcxproj|solutionrelative:base\\stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{F266A6B4-CBC2-41C0-9F55-056959ABA352}|base_test\\base_test.vcxproj|C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base_test\\test_tstack.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F266A6B4-CBC2-41C0-9F55-056959ABA352}|base_test\\base_test.vcxproj|solutionrelative:base_test\\test_tstack.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F266A6B4-CBC2-41C0-9F55-056959ABA352}|base_test\\base_test.vcxproj|C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base_test\\test_main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F266A6B4-CBC2-41C0-9F55-056959ABA352}|base_test\\base_test.vcxproj|solutionrelative:base_test\\test_main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,7 +46,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "test_main.cpp",
               "DocumentMoniker": "C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base_test\\test_main.cpp",
               "RelativeDocumentMoniker": "base_test\\test_main.cpp",
@@ -54,12 +54,11 @@
               "RelativeToolTip": "base_test\\test_main.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-19T15:16:45.063Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-19T15:16:45.063Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "test_tstack.cpp",
               "DocumentMoniker": "C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base_test\\test_tstack.cpp",
               "RelativeDocumentMoniker": "base_test\\test_tstack.cpp",
@@ -67,69 +66,69 @@
               "RelativeToolTip": "base_test\\test_tstack.cpp",
               "ViewState": "AgIAACQAAAAAAAAAAAAAAFIAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-01T15:02:42.485Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T15:02:42.485Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "test_tpostfix.cpp",
               "DocumentMoniker": "C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base_test\\test_tpostfix.cpp",
               "RelativeDocumentMoniker": "base_test\\test_tpostfix.cpp",
               "ToolTip": "C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base_test\\test_tpostfix.cpp",
               "RelativeToolTip": "base_test\\test_tpostfix.cpp",
-              "ViewState": "AgIAAAsBAAAAAAAAAAAAACIBAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAANsAAAAAAAAAAAAAACIBAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-01T15:02:37.962Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "sample_postfix.cpp",
               "DocumentMoniker": "C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base\\sample_postfix.cpp",
               "RelativeDocumentMoniker": "base\\sample_postfix.cpp",
               "ToolTip": "C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base\\sample_postfix.cpp",
               "RelativeToolTip": "base\\sample_postfix.cpp",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAACsAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-01T14:36:55.108Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 2,
               "Title": "stack.h",
               "DocumentMoniker": "C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base\\stack.h",
               "RelativeDocumentMoniker": "base\\stack.h",
               "ToolTip": "C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base\\stack.h",
               "RelativeToolTip": "base\\stack.h",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAAAF4AAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAIwG4AAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-23T17:11:08.045Z"
+              "WhenOpened": "2026-11-23T17:11:08.045Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "postfix.cpp",
               "DocumentMoniker": "C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base\\postfix.cpp",
               "RelativeDocumentMoniker": "base\\postfix.cpp",
               "ToolTip": "C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base\\postfix.cpp",
               "RelativeToolTip": "base\\postfix.cpp",
-              "ViewState": "AgIAAKMAAAAAAAAAAADwv7AAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAIYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-11-23T17:09:29.25Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "postfix.h",
               "DocumentMoniker": "C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base\\postfix.h",
               "RelativeDocumentMoniker": "base\\postfix.h",
               "ToolTip": "C:\\Users\\Admin\\Source\\Repos\\mp2-lab3-postfix\\Kurapin\\base\\postfix.h",
               "RelativeToolTip": "base\\postfix.h",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAABgAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADAAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-11-23T17:08:05.099Z",
               "EditorCaption": ""

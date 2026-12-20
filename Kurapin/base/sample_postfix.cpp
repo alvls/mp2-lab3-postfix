@@ -15,7 +15,10 @@ void Menu() {
 
 void main()
 {
-    setlocale(LC_ALL, "Russian");
+    std::setlocale(LC_NUMERIC, "C");
+
+    std::setlocale(LC_CTYPE, "Russian");
+    std::setlocale(LC_COLLATE, "Russian"); 
 
     TPostfix postfix("a + b");
 
